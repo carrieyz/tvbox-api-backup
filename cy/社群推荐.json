@@ -1,38 +1,33 @@
 {
   "owned": [
     {
-      "name": "X4误道者备份总群•QQ群",
-      "url": "https://qm.qq.com/q/MpvrKln5Wa",
+      "name": "聊天聊地总群•QQ群",
+      "url": "https://qm.qq.com/q/YkTZDqWhCm",
       "icon": "vip/qq.svg"
     },
     {
-      "name": "X4误道者备份禁言不踢•QQ群",
-      "url": "https://qm.qq.com/q/aGsuOxA7sI",
+      "name": "禁言不踢•QQ群",
+      "url": "https://qm.qq.com/q/YkTZDqWhCm",
       "icon": "vip/qq.svg"
     },
     {
-      "name": "顺其自然分群•QQ群",
-      "url": "https://qm.qq.com/q/POqRszk0UA",
+      "name": "聊天聊地分群•QQ群",
+      "url": "https://qm.qq.com/q/YkTZDqWhCm",
       "icon": "vip/qq.svg"
     },
     {
-      "name": "幸福年年分群•QQ群",
-      "url": "https://qm.qq.com/q/8DzXKJOfrU",
-      "icon": "vip/qq.svg"
-    },
-    {
-      "name": "OK小佬分群•QQ群",
-      "url": "https://qm.qq.com/q/l9TV6IIhIk",
+      "name": "聊天聊地分群1•QQ群",
+      "url": "https://qm.qq.com/q/YkTZDqWhCm",
       "icon": "vip/qq.svg"
     },
     {
       "name": "Telegram 交流群组",
-      "url": "https://t.me/tg6603",
+      "url": "https://t.me/+4LqTpjZ1dbA3ZmE1",
       "icon": "vip/tg.svg"
     },
     {
       "name": "GitHub 开源仓库",
-      "url": "https://github.com/lubin776/tvbox-api-backup",
+      "url": "https://github.com/carrieyx/tvbox-api-backup",
       "icon": "vip/gh.svg"
     }
   ],
